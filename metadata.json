@@ -1,0 +1,5 @@
+{
+  "name": "UniFeedback",
+  "description": "A secure, role-based University Feedback Management System featuring anonymous student submissions, dynamic form building, and comprehensive analytics dashboards for Admins, Faculty, and HODs.",
+  "requestFramePermissions": []
+}
